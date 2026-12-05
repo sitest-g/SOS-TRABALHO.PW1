@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-tema="escuro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CHRONOS — Catálogo de Relógios</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  <header class="cabecalho">
+    <div class="container d-flex justify-content-between align-items-center">
+      <a class="logo" href="index.html">CHRONOS</a>
+      <button class="botao-tema" id="botaoTema" type="button">Tema claro</button>
+    </div>
+  </header>
+
+  <main class="container py-5">
+    <h1 class="titulo">Catálogo de relógios</h1>
+
+    <div class="filtros">
+      <button class="botao-filtro ativo" type="button" data-filtro="todos">Todos</button>
+      <button class="botao-filtro" type="button" data-filtro="automatico">Automáticos</button>
+      <button class="botao-filtro" type="button" data-filtro="bateria">Bateria</button>
+    </div>
+
+    <div class="row g-4">
+      <div class="col-6 col-lg-3 cartao-coluna" data-tipo="automatico">
+        <a class="cartao" href="relogio-01.html">
+          <div class="foto"><img src="images/seiko-5-sports-srpd55.jpg" alt="Seiko 5 Sports SRPD55"></div>
+          <p class="fabricante">Seiko</p>
+          <h2>5 Sports SRPD55</h2>
+          <p class="mecanismo">Automático</p>
+        </a>
+      </div>
+      <div class="col-6 col-lg-3 cartao-coluna" data-tipo="automatico">
+        <a class="cartao" href="relogio-02.html">
+          <div class="foto"><img src="images/orient-bambino.jpg" alt="Orient Bambino"></div>
+          <p class="fabricante">Orient</p>
+          <h2>Bambino</h2>
+          <p class="mecanismo">Automático</p>
+        </a>
+      </div>
+      <div class="col-6 col-lg-3 cartao-coluna" data-tipo="bateria">
+        <a class="cartao" href="relogio-03.html">
+          <div class="foto"><img src="images/timex-weekender.jpg" alt="Timex Weekender"></div>
+          <p class="fabricante">Timex</p>
+          <h2>Weekender</h2>
+          <p class="mecanismo">Bateria (quartzo)</p>
+        </a>
+      </div>
+      <div class="col-6 col-lg-3 cartao-coluna" data-tipo="bateria">
+        <a class="cartao" href="relogio-04.html">
+          <div class="foto"><img src="images/bulova-lunar-pilot.jpg" alt="Bulova Lunar Pilot"></div>
+          <p class="fabricante">Bulova</p>
+          <h2>Lunar Pilot</h2>
+          <p class="mecanismo">Bateria (quartzo)</p>
+        </a>
+      </div>
+    </div>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
